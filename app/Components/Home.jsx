@@ -91,7 +91,7 @@ const Home = () => {
           src="/images/profilePic.png"
           alt="Profile"
           fill
-          sizes="288px"
+          sizes="500px"
           className="object-cover object-top"
         />
       </motion.div>
