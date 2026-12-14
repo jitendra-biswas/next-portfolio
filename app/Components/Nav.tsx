@@ -4,10 +4,6 @@ import { BsSend } from "react-icons/bs";
 const Nav = () => {
   const links = [
     {
-      id: "/",
-      linkName: "Home",
-    },
-    {
       id: "#project",
       linkName: "Projects",
     },

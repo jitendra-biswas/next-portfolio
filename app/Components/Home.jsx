@@ -9,9 +9,6 @@ import { CgMail } from "react-icons/cg";
 import { FaGithub, FaInstagram, FaLinkedinIn } from "react-icons/fa";
 import { PiReadCvLogo } from "react-icons/pi";
 import { AnimatePresence, motion } from "motion/react";
-import { CiMail } from "react-icons/ci";
-import { IoMdCall } from "react-icons/io";
-import { IoLocationOutline } from "react-icons/io5";
 const Home = () => {
   const [ActiveProfile, setActiveProfile] = useState(false);
   const leftRef = useRef("");
@@ -54,13 +51,13 @@ const Home = () => {
           ref={leftRef}
           className="w-fit left relative group cursor-pointer"
         >
-          <div className="relative profile-picture w-32 h-32  ">
+          <div className="relative profile-picture w-28 h-28 bg-yellow-400 overflow-hidden rounded-full ">
             <Image
-              src="/images/profileimg.png"
+              src="/images/profilePic.png"
               alt="Profile"
-              className="object-cover object-top scale-140 hover:scale-150 transition-all"
+              className="object-cover object-top pt-5 scale-140 hover:scale-125 transition-all"
               fill
-              sizes="140px"
+              sizes="120px"
             />
           </div>
 
@@ -73,121 +70,36 @@ const Home = () => {
           </p>
         </motion.div>
 
-        <AnimatePresence>
-          {ActiveProfile && (
-            <div
-              onClick={() => setActiveProfile(!ActiveProfile)}
-              className="img-container w-full h-screen flex items-center justify-center fixed top-0 left-0 z-99 bg-zinc-800/50 backdrop-blur-xs"
-            >
-              <motion.div
-                layoutId="profile"
-                layout="position"
-                onClick={(e) => e.stopPropagation()}
-                className="w-[32vw] max-md:w-full h-fit bg-popover rounded-xl border border-chart-5 px-7 py-6 max-md:p-2 border-t-yellow-500"
-              >
-                <div className="flex gap-5">
-                  <motion.div className="relative max-md:hidden profile-picture w-32 h-32  rounded-full overflow-hidden shadow-2xl">
-                    <Image
-                      src="/images/profileimg.png"
-                      alt=""
-                      className="object-cover object-top scale-100"
-                      fill
-                      sizes="140px"
-                    />
-                  </motion.div>
-                  
-                  <div>
-                    <h1 className="text-3xl font-semibold text-primary">Jitendra Biswas</h1>
-                    <h2 className="text-sm font-semibold text-primary">
-                      Full Stack Web Developer
-                    </h2>
-                    <h3 className="text-xs font-semibold text-gray-400">
-                      Intern at - Going Genius
-                    </h3>
-                    <div className="flex gap-3 mt-3">
-                      <Image
-                        src="/images/ts.png"
-                        width={25}
-                        height={22}
-                        alt="typescript"
-                      />
-                      <Image
-                        src="/images/reactjs.png"
-                        width={25}
-                        height={25}
-                        alt="reactjs"
-                        className="react"
-                      />
-                      <Image
-                        src="/images/nodejs.png"
-                        width={25}
-                        height={25}
-                        alt="nodejs"
-                      />
-                      <Image
-                        src="/images/nextjs.png"
-                        width={25}
-                        height={25}
-                        alt="nextjs"
-                      />
-                      <Image
-                        src="/images/tailwindcss.png"
-                        width={25}
-                        height={25}
-                        alt="tailwindcss"
-                      />
-                      <Image
-                        src="/images/mongodb.png"
-                        width={25}
-                        height={25}
-                        alt="mongodb"
-                      />
-                      <Image
-                        src="/images/supabase.png"
-                        width={25}
-                        height={25}
-                        alt="supabase"
-                      />
-                    </div>
-                  </div>
-                </div>
-                
-                {/* Contacts */}
-                <div className="flex justify-between items-center mr-5 max-md:mr-0">
-                  <div className="mt-5 flex flex-col gap-2">
-                 <div className="flex gap-2 items-center">
-                   <CiMail className="text-xl" /> <p className="text-sm text-zinc-220">jitendrabiswas12344@gmail.com</p>
-                 </div>
-                 <div className="flex gap-2 items-center">
-                   <IoMdCall className="text-xl" /> <p className="text-sm text-zinc-220">+977-9819999854</p>
-                 </div>
-                 <div className="flex gap-2 items-center">
-                   <IoLocationOutline className="text-xl" /> <p className="text-sm text-zinc-220">Kathmandu, Nepal</p>
-                 </div>
-                 
+        
 
-                 <div className="flex">
-                  <div className="flex gap-2 mt-3 ">
-                  <Link href="https://github.com/jitendra-biswas" target="_blank">
-                  <FaGithub className="text-xl" />
-                  </Link>
-                  <Link href="https://www.linkedin.com/in/jitendra-biswas-603206361/" target="_blank">
-                  <FaLinkedinIn className="text-xl" />
-                  </Link>
-                  <Link href="https://www.instagram.com/biswashanish/" target="_blank">
-                  <FaInstagram  className="text-xl" />
-                  </Link>
-                 </div>
-                 </div>
-                </div>
-                <div className="w-24 h-24 border-2 border-gray-100 rounded overflow-hidden">
-                  <img src="/whatsapp.png" alt="" />
-                </div>
-                </div>
-              </motion.div>
-            </div>
-          )}
-        </AnimatePresence>
+<AnimatePresence>
+  {ActiveProfile && (
+    <motion.div
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      exit={{ opacity: 0 }}
+      transition={{ duration: 0.3 }}
+      onClick={() => setActiveProfile(false)}
+      className="fixed inset-0 z-99 flex items-center justify-center bg-zinc-900/60 backdrop-blur-sm"
+    >
+      <motion.div
+        layoutId="profile"
+        onClick={(e) => e.stopPropagation()}
+        className="relative w-72 h-72 max-md:w-64 max-md:h-64 overflow-hidden rounded-full shadow-2xl"
+      >
+        <Image
+          src="/images/profilePic.png"
+          alt="Profile"
+          fill
+          sizes="288px"
+          className="object-cover object-top"
+        />
+      </motion.div>
+    </motion.div>
+  )}
+</AnimatePresence>
+
+
         <div ref={rightRef} className="right">
           <h1 className="font-bold text-md mt-3 dark:text-zinc-100 light:text-zinc-800">
             <span className="text-md">Hello, I'm,</span> <br />{" "}
@@ -304,7 +216,7 @@ const Home = () => {
       <div ref={btnRef} className="buttons flex gap-2">
         <motion.div whileHover={{ scale: 1.1 }}>
           <Link
-            href="https://drive.google.com/file/d/1mxrVOzMPQ9vmWOLgt0RFtI1pRu6vcHps/view?usp=sharing"
+            href="https://drive.google.com/file/d/1U1Dnw--bTCEOIJ-J3si_7r4btrGDL5xP/view?usp=drive_link"
             target="_blank"
             className="border-2 border-zinc-220 text-sm px-3 py-1 rounded-md flex items-center gap-1 cursor-pointer dark:text-zinc-100 light:text-zinc-800  transition-all"
           >
@@ -333,7 +245,7 @@ const Home = () => {
         </motion.div>
         <motion.div whileHover={{ scale: 1.4 }}>
           <Link
-            href="https://www.linkedin.com/in/jitendra-biswas-60{226361/"
+            href="https://www.linkedin.com/in/jitendra-biswas-603206361/"
             target="_blank"
             className="linkedin dark:text-zinc{220 text-xl w-6 h-6 cursor-pointer transition-all"
           >
