@@ -51,7 +51,7 @@ const Home = () => {
           ref={leftRef}
           className="w-fit left relative group cursor-pointer"
         >
-          <div className="relative profile-picture w-28 h-28 bg-yellow-400 overflow-hidden rounded-full ">
+          <div className="relative profile-picture w-28 h-28 bg-yellow-300 overflow-hidden rounded-full ">
             <Image
               src="/images/profilePic.png"
               alt="Profile"
