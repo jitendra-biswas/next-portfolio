@@ -38,7 +38,7 @@ const page = () => {
             icon:<PiReadCvLogo  className='text-5xl dark:bg-zinc-900 p-1 rounded' />,
             icon_name:"Resume/CV",
             contact_name:"View Resume",
-            link:"https://drive.google.com/file/d/1U1Dnw--bTCEOIJ-J3si_7r4btrGDL5xP/view?usp=drive_link",
+            link:"https://drive.google.com/file/d/13Ll5_7_8hJAZqcssT1ocmAfkardGxPNT/view?usp=drive_link",
 
         }
     ]

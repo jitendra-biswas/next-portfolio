@@ -216,7 +216,7 @@ const Home = () => {
       <div ref={btnRef} className="buttons flex gap-2">
         <motion.div whileHover={{ scale: 1.1 }}>
           <Link
-            href="https://drive.google.com/file/d/1U1Dnw--bTCEOIJ-J3si_7r4btrGDL5xP/view?usp=drive_link"
+            href="https://drive.google.com/file/d/13Ll5_7_8hJAZqcssT1ocmAfkardGxPNT/view?usp=drive_link"
             target="_blank"
             className="border-2 border-zinc-220 text-sm px-3 py-1 rounded-md flex items-center gap-1 cursor-pointer dark:text-zinc-100 light:text-zinc-800  transition-all"
           >
